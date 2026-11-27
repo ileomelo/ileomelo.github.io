@@ -5,26 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfólio de Leonardo Melo. Projetos de análise de dados, Business Intelligence e engenharia de dados com Power BI, SQL e Python.">
   <title>Leonardo Melo — Análise de Dados e BI</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="theme.js"></script>
+  <script src="hero.js" defer></script>
 </head>
 <body id="inicio">
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#inicio">
-        <span class="brand-mark" aria-hidden="true">LM</span>
-        <span>Leonardo Melo</span>
-      </a>
+      <a class="brand" href="#inicio" aria-label="Leonardo Melo, início"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Leonardo Melo</span></a>
       <nav class="site-nav" aria-label="Navegação principal">
         <a href="#projetos">Projetos</a>
         <a href="#sobre">Sobre</a>
         <a href="#contato">Contato</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" hidden>
+      <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" title="Alternar tema" hidden>
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
     </div>
@@ -33,122 +28,173 @@
   <main id="conteudo" tabindex="-1">
     <section class="container hero" aria-labelledby="titulo">
       <div class="hero-copy">
-        <p class="eyebrow">Análise de dados &amp; Business Intelligence</p>
-        <h1 id="titulo">Leonardo<br>Melo<span class="title-period">.</span></h1>
-        <p class="hero-description">Uso SQL, Python e Power BI para investigar perguntas de negócio, da preparação dos dados à construção de dashboards.</p>
+        <p class="eyebrow hero-eyebrow">Análise de dados &amp; BI</p>
+        <h1 id="titulo">Leonardo<br><em>Melo</em><span class="name-period" aria-hidden="true">.</span></h1>
+        <p class="hero-description">Uso SQL, Python e Power BI para responder a perguntas de negócio, da preparação dos dados à construção de dashboards.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projetos">Explorar projetos</a>
-          <a class="button button-secondary" href="https://www.linkedin.com/in/ileomelo">LinkedIn</a>
+          <a class="button" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+          <a class="quiet-link" href="#sobre">Sobre mim</a>
         </div>
       </div>
-      <div class="hero-art">
-        <img src="images/visualizacao-dados.jpg" alt="" width="1250" height="938" fetchpriority="high">
-      </div>
+      <figure class="study" aria-labelledby="titulo-grafico" aria-describedby="resumo-grafico">
+        <div class="study-heading">
+          <div class="study-title"><span class="figure-number">Fig. 01</span><h2 id="titulo-grafico">Receita mensal</h2></div>
+          <button class="study-switch" type="button" aria-controls="estudo-superficie estudo-barras" hidden>
+            <span class="switch-mark" aria-hidden="true"></span><span class="switch-label">Ver barras</span>
+          </button>
+        </div>
+        <div class="study-plate">
+          <img id="estudo-superficie" class="surface" src="images/receita-superficie.webp" srcset="images/receita-superficie-600.webp 600w, images/receita-superficie-1000.webp 1000w, images/receita-superficie.webp 1500w" sizes="(max-width: 46rem) 95vw, (min-width: 94rem) 720px, 49vw" alt="Interpretação artística da receita mensal em linhas de cobre. O maior valor da série ilustrativa é R$ 84 mil em junho." width="1500" height="1000" fetchpriority="high">
+          <div class="series" id="estudo-barras" hidden>
+            <ul class="bars" aria-label="Receita mensal em milhares de reais">
+              <li style="--value: 42%"><span class="month">Jan</span><span class="bar"><b>42</b></span></li>
+              <li style="--value: 55%"><span class="month">Fev</span><span class="bar"><b>55</b></span></li>
+              <li style="--value: 49%"><span class="month">Mar</span><span class="bar"><b>49</b></span></li>
+              <li style="--value: 61%"><span class="month">Abr</span><span class="bar"><b>61</b></span></li>
+              <li style="--value: 57%"><span class="month">Mai</span><span class="bar"><b>57</b></span></li>
+              <li style="--value: 84%" class="peak"><span class="month">Jun</span><span class="bar"><b>84</b></span></li>
+              <li style="--value: 71%"><span class="month">Jul</span><span class="bar"><b>71</b></span></li>
+              <li style="--value: 78%"><span class="month">Ago</span><span class="bar"><b>78</b></span></li>
+            </ul>
+          </div>
+        </div>
+        <figcaption id="resumo-grafico"><span>Série ilustrativa</span><span>Jan — Ago <i>/</i> R$ mil</span></figcaption>
+      </figure>
     </section>
 
     <section class="container projects section" id="projetos" aria-labelledby="titulo-projetos">
-      <div class="section-heading">
-        <h2 id="titulo-projetos">Projetos selecionados</h2>
-        <a class="text-link" href="https://github.com/ileomelo">Ver perfil no GitHub</a>
+      <header class="section-heading">
+        <h2 id="titulo-projetos">Projetos <em>selecionados</em><span class="accent-period" aria-hidden="true">.</span></h2>
+        <a class="text-link" href="https://github.com/ileomelo">Perfil no GitHub <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <div class="featured">
+        <article class="feature-primary">
+          <a class="feature-link" href="https://github.com/ileomelo/samsung-supply-chain-dashboard" aria-labelledby="projeto-samsung">
+            <div class="feature-art samsung-art"><img src="images/samsung-overview.webp" alt="Página Overview do relatório Samsung com indicadores de vendas, distribuição, compras e estoque." width="1446" height="810" loading="lazy"></div>
+            <div class="feature-info">
+              <p class="eyebrow">Business Intelligence</p>
+              <h3 id="projeto-samsung">Samsung Supply Chain Dashboard</h3>
+              <p class="project-description">Estruturei o modelo semântico e validei indicadores para analisar compras, estoque, produção, vendas e remessas em uma base de treinamento.</p>
+              <p class="project-stack">Power BI · 6 páginas · 40 medidas DAX</p>
+              <span class="project-destination" aria-hidden="true">Ver repositório <span>↗</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article>
+          <a class="feature-link" href="https://github.com/ileomelo/lakehouse-project-airflow" aria-labelledby="projeto-lakehouse">
+            <div class="feature-art"><img src="images/lakehouse-camadas.webp" alt="Três camadas empilhadas representam a arquitetura Bronze, Silver e Gold do lakehouse." width="1500" height="1000" loading="lazy"></div>
+            <div class="feature-info">
+              <p class="eyebrow">Engenharia de dados</p>
+              <h3 id="projeto-lakehouse">Lakehouse com Apache Airflow</h3>
+              <p class="project-description">Organizei a ingestão e a transformação de dados de CRM e ERP até o modelo dimensional de vendas. As DAGs permitem reprocessar os dados por data.</p>
+              <p class="project-stack">Airflow, DuckDB, Parquet, MinIO</p>
+              <span class="project-destination" aria-hidden="true">Ver repositório <span>↗</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article>
+          <a class="feature-link" href="https://github.com/ileomelo/data-warehouse" aria-labelledby="projeto-warehouse">
+            <div class="feature-art warehouse-art" role="img" aria-label="Na camada Gold, as dimensões de clientes e produtos se relacionam com a tabela de fatos de vendas.">
+              <div class="warehouse-schema" aria-hidden="true">
+                <div class="schema-dimensions">
+                  <div class="schema-table"><strong>dim_customers</strong><span>customer_key</span></div>
+                  <div class="schema-table"><strong>dim_products</strong><span>product_key</span></div>
+                </div>
+                <div class="schema-table schema-fact"><strong>fact_sales</strong><span>customer_key<br>product_key</span></div>
+              </div>
+            </div>
+            <div class="feature-info">
+              <p class="eyebrow">Modelagem dimensional</p>
+              <h3 id="projeto-warehouse">Data Warehouse em SQL Server</h3>
+              <p class="project-description">Integrei dados de CRM e ERP em um modelo de vendas que permite consultar o que cada cliente comprou e como as vendas variam por produto.</p>
+              <p class="project-stack">SQL Server · ETL · Arquitetura Medallion</p>
+              <span class="project-destination" aria-hidden="true">Ver repositório <span>↗</span></span>
+            </div>
+          </a>
+        </article>
       </div>
 
-      <article class="project-feature">
-        <div class="project-feature-body">
-          <p class="eyebrow">Engenharia de dados</p>
-          <h3><a class="project-link" href="https://github.com/ileomelo/lakehouse-project-airflow">Lakehouse com Apache Airflow</a></h3>
-          <p>Pipeline que carrega dados de CRM e ERP, executa as transformações e cria dimensões e fatos de vendas. As DAGs permitem reprocessar os dados por data.</p>
-          <ul class="tags" aria-label="Tecnologias">
-            <li>Airflow</li>
-            <li>DuckDB</li>
-            <li>Parquet</li>
-            <li>MinIO</li>
-          </ul>
-          <span class="project-destination" aria-hidden="true">Ver no GitHub</span>
-        </div>
-        <div class="lakehouse-figure" aria-hidden="true">
-          <div class="lakehouse-layers">
-            <span class="lakehouse-layer lakehouse-gold">Gold</span>
-            <span class="lakehouse-layer lakehouse-silver">Silver</span>
-            <span class="lakehouse-layer lakehouse-bronze">Bronze</span>
-          </div>
-        </div>
-      </article>
-
-      <div class="project-grid">
-        <article class="project-card">
-          <p class="eyebrow">Engenharia de dados</p>
-          <h3><a class="project-link" href="https://github.com/ileomelo/data-warehouse">Data Warehouse em SQL Server</a></h3>
-          <p>Pipeline de ETL em arquitetura Medallion para carregar dados brutos, tratar inconsistências e disponibilizar tabelas para análise.</p>
-          <ul class="tags" aria-label="Tecnologias"><li>SQL Server</li><li>ETL</li><li>Modelagem dimensional</li></ul>
-          <span class="project-destination" aria-hidden="true">Ver no GitHub</span>
-        </article>
-        <article class="project-card">
-          <p class="eyebrow">Machine Learning</p>
-          <h3><a class="project-link" href="https://github.com/ileomelo/reviews-naive-bayes">Sentimento em avaliações</a></h3>
-          <p>Análise exploratória e classificação do sentimento em avaliações de usuários com processamento de texto e Naive Bayes.</p>
-          <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>NLP</li><li>Naive Bayes</li></ul>
-          <span class="project-destination" aria-hidden="true">Ver no GitHub</span>
-        </article>
-        <article class="project-card">
-          <p class="eyebrow">Análise exploratória</p>
-          <h3><a class="project-link" href="https://github.com/ileomelo/london-bikes">Uso de bicicletas em Londres</a></h3>
-          <p>Estudo dos horários de pico e da relação entre sazonalidade, clima e demanda por bicicletas em Londres.</p>
-          <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>Pandas</li><li>Tableau</li></ul>
-          <span class="project-destination" aria-hidden="true">Ver no GitHub</span>
-        </article>
-        <article class="project-card">
-          <p class="eyebrow">Estudo de caso</p>
-          <h3><a class="project-link" href="https://github.com/ileomelo/cyclistic-case-study">Cyclistic</a></h3>
-          <p>Comparação entre assinantes e usuários ocasionais de um serviço de bicicletas em Chicago para orientar a conversão em assinaturas anuais.</p>
-          <ul class="tags" aria-label="Contexto"><li>Google Data Analytics Capstone</li></ul>
-          <span class="project-destination" aria-hidden="true">Ver no GitHub</span>
-        </article>
-        <article class="project-card">
-          <p class="eyebrow">SQL</p>
-          <h3><a class="project-link" href="https://github.com/ileomelo/Mastering-SQL-Server">Mastering SQL Server</a></h3>
-          <p>Scripts e exemplos de SQL Server, de consultas básicas a técnicas de desempenho.</p>
-          <ul class="tags" aria-label="Tecnologias"><li>SQL Server</li><li>T-SQL</li></ul>
-          <span class="project-destination" aria-hidden="true">Ver no GitHub</span>
-        </article>
-        <article class="project-card">
-          <p class="eyebrow">Visualização de dados</p>
-          <h3><a class="project-link" href="https://public.tableau.com/app/profile/leonardo.melo7021/vizzes">Dashboards no Tableau</a></h3>
-          <p>Coleção de dashboards e análises interativas publicados no meu perfil do Tableau Public.</p>
-          <ul class="tags" aria-label="Tecnologias"><li>Tableau</li></ul>
-          <span class="project-destination" aria-hidden="true">Ver no Tableau Public</span>
-        </article>
-      </div>
+      <section class="project-index" aria-labelledby="titulo-outros-projetos">
+        <h3 id="titulo-outros-projetos">Outros projetos</h3>
+        <ul class="project-list">
+          <li>
+            <a class="project-row" href="https://github.com/ileomelo/reviews-naive-bayes" aria-labelledby="projeto-avaliacoes">
+              <span class="eyebrow">Machine Learning</span>
+              <div>
+                <h4 id="projeto-avaliacoes">Sentimento em avaliações</h4>
+                <p>Análise de avaliações e classificação de sentimento com Naive Bayes.</p>
+              </div>
+              <span class="project-destination" aria-hidden="true">GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-row" href="https://github.com/ileomelo/cyclistic-case-study" aria-labelledby="projeto-cyclistic">
+              <span class="eyebrow">Estudo de caso</span>
+              <div>
+                <h4 id="projeto-cyclistic">Cyclistic</h4>
+                <p>Comparação de viagens de assinantes e usuários ocasionais de bicicletas em Chicago.</p>
+              </div>
+              <span class="project-destination" aria-hidden="true">GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-row" href="https://github.com/ileomelo/Mastering-SQL-Server" aria-labelledby="projeto-sql">
+              <span class="eyebrow">SQL</span>
+              <div>
+                <h4 id="projeto-sql">Mastering SQL Server</h4>
+                <p>Scripts que vão de consultas básicas a técnicas de desempenho.</p>
+              </div>
+              <span class="project-destination" aria-hidden="true">GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-row" href="https://public.tableau.com/app/profile/leonardo.melo7021/vizzes" aria-labelledby="projeto-tableau">
+              <span class="eyebrow">Visualização de dados</span>
+              <div>
+                <h4 id="projeto-tableau">Dashboards no Tableau</h4>
+                <p>Coleção de painéis e análises interativas no Tableau Public.</p>
+              </div>
+              <span class="project-destination" aria-hidden="true">Tableau Public</span>
+            </a>
+          </li>
+        </ul>
+      </section>
     </section>
 
     <section class="container about section" id="sobre" aria-labelledby="titulo-sobre">
-      <div class="about-intro">
+      <div class="about-inner">
         <img class="portrait" src="images/leonardo-melo.jpg" alt="Retrato ilustrado de Leonardo Melo" width="360" height="540" loading="lazy">
-        <div>
-          <h2 id="titulo-sobre">Sobre mim</h2>
-          <p>Comecei no desenvolvimento web e depois direcionei meus estudos e projetos para a análise de dados. Gosto de acompanhar todo o processo, da investigação das fontes à apresentação dos resultados.</p>
+        <div class="about-copy">
+          <h2 class="eyebrow" id="titulo-sobre">Sobre mim</h2>
+          <p class="about-lead">Do desenvolvimento web à <em>análise de dados</em><span class="accent-period" aria-hidden="true">.</span></p>
+          <p class="about-description">Comecei no desenvolvimento web e hoje uso essa base em projetos de dados. Gosto de acompanhar o processo inteiro, da investigação das fontes à apresentação dos resultados.</p>
           <p class="credential">Google Data Analytics Professional Certificate</p>
+
+          <div class="skills" id="habilidades">
+            <h3 class="eyebrow">Ferramentas e técnicas</h3>
+            <dl>
+              <div><dt>Preparação</dt><dd>SQL Server, BigQuery, Power Query, ETL</dd></div>
+              <div><dt>Análise</dt><dd>Python, Pandas, Excel, Google Sheets</dd></div>
+              <div><dt>Modelagem e BI</dt><dd>Modelagem dimensional, Power BI, DAX, Tableau</dd></div>
+            </dl>
+          </div>
         </div>
-      </div>
-      <div class="skills" id="habilidades">
-        <h3>Ferramentas e técnicas</h3>
-        <dl>
-          <div><dt>Preparação</dt><dd>SQL Server, BigQuery, Power Query, ETL</dd></div>
-          <div><dt>Análise</dt><dd>Python, Pandas, Excel, Google Sheets</dd></div>
-          <div><dt>Modelagem e BI</dt><dd>Modelagem dimensional, Power BI, DAX, Tableau</dd></div>
-        </dl>
       </div>
     </section>
 
     <section class="container contact section" id="contato" aria-labelledby="titulo-contato">
       <div class="contact-panel">
         <div>
-          <h2 id="titulo-contato">Vamos conversar?</h2>
+          <h2 id="titulo-contato">Vamos <em>conversar?</em></h2>
           <p>Para falar sobre projetos, oportunidades ou colaboração.</p>
         </div>
         <div class="contact-actions">
-          <a class="button button-contact" href="mailto:leo.a.s.melo@gmail.com">Enviar e-mail</a>
-          <a class="button button-contact-outline" href="https://www.linkedin.com/in/ileomelo">LinkedIn</a>
-          <a class="button button-contact-outline" href="https://github.com/ileomelo">GitHub</a>
+          <a class="button contact-button" href="mailto:leo.a.s.melo@gmail.com">Enviar e-mail <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/ileomelo">LinkedIn</a>
+          <a class="text-link" href="https://github.com/ileomelo">GitHub</a>
         </div>
       </div>
     </section>
@@ -156,7 +202,7 @@
 
   <footer class="container site-footer">
     <span>Leonardo Melo · Portfólio de dados</span>
-    <a class="text-link" href="#inicio">Voltar ao início</a>
+    <a class="text-link" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
   </footer>
 </body>
 </html>
