@@ -153,8 +153,7 @@ em { font-family: var(--serif); font-weight: 400; }
 .schema-fact { position: relative; margin: calc(2 * var(--branch)) auto 0; border-color: #daa17f; }
 .schema-fact strong { color: #172830; background: #e3b08e; border-color: #daa17f; }
 .schema-fact::before { content: ""; position: absolute; left: 50%; bottom: 100%; height: calc(var(--branch) + 1px); border-left: 1px solid var(--trace); }
-.samsung-art { display: grid; place-items: center; align-self: stretch; aspect-ratio: auto; min-height: clamp(18rem, 28vw, 28rem); padding: 8% 6.5%; background-color: #899db4; background-image: repeating-linear-gradient(135deg, #ffffff0e 0 1px, transparent 1px 5px), linear-gradient(145deg, #c2cdd8, #738aa6); }
-.samsung-art > img { height: auto; border-radius: 4px; box-shadow: 0 12px 25px #172e4b45, 0 2px 5px #172e4b40; }
+.samsung-art { aspect-ratio: 3 / 2; }
 .feature-info { padding-block: 1.15rem 0; }
 .feature-primary .feature-info { padding: clamp(1.6rem, 3.6vw, 3.9rem); }
 .feature-info .eyebrow, .about .eyebrow { color: var(--accent); }
@@ -241,7 +240,6 @@ em { font-family: var(--serif); font-weight: 400; }
   .section-heading h2 { font-size: clamp(2.7rem, 8.2vw, 3.8rem); }
   .featured, .feature-primary .feature-link { grid-template-columns: minmax(0, 1fr); }
   .feature-primary .feature-info { padding: 1.3rem 1.4rem 1.6rem; }
-  .samsung-art { aspect-ratio: 1.75; min-height: 0; }
   .feature-primary h3 { max-width: 22ch; }
   .project-row { grid-template-columns: minmax(0,1fr) auto; }
   .project-row > .eyebrow { grid-column: 1/-1; }
