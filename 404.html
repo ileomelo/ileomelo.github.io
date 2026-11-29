@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B0C0E" />
+    <meta name="robots" content="noindex" />
+    <title>Página não encontrada | Leonardo Melo</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        background: #0b0c0e;
+        color: #f2efe8;
+      }
+      body {
+        min-height: 100svh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        font:
+          1rem/1.55 system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(36rem, calc(100% - 3rem));
+        padding-block: 2rem;
+      }
+      .code {
+        font: 1rem/1.5 monospace;
+        color: #c6ff3d;
+      }
+      h1 {
+        font:
+          400 clamp(2.5rem, 9vw, 5.2rem)/0.98 Georgia,
+          serif;
+        margin: 0.6rem 0;
+      }
+      p {
+        color: #b6b8b1;
+      }
+      a {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.65rem 1rem;
+        border-radius: 0.25rem;
+        background: #c6ff3d;
+        color: #0b0c0e;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      a:focus-visible {
+        outline: 2px solid #c6ff3d;
+        outline-offset: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="code">Erro 404</p>
+      <h1>Página não encontrada</h1>
+      <p>
+        O endereço pode ter mudado. Meus projetos e meu contato estão na página
+        inicial.
+      </p>
+      <a id="home" href="./">Ir para a página inicial</a>
+    </main>
+    <script>
+      // O GitHub Pages mantém a URL solicitada. Subimos os diretórios de URLs antigas
+      // e preservamos o primeiro segmento quando ele é o nome de uma project page.
+      if (location.hostname.endsWith(".github.io")) {
+        const path = location.pathname.split("/").filter(Boolean);
+        const projectRoot = location.hostname === "ileomelo.github.io" ? 0 : 1;
+        const currentDepth = location.pathname.endsWith("/")
+          ? path.length
+          : Math.max(0, path.length - 1);
+        document
+          .querySelector("#home")
+          .setAttribute(
+            "href",
+            "../".repeat(Math.max(0, currentDepth - projectRoot)) || "./",
+          );
+      }
+    </script>
+  </body>
+</html>
